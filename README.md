@@ -1,7 +1,7 @@
 <div align="center" width="50">
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=B536FF&width=435&lines=Hello+World!+I'm+Nada+Ali+%F0%9F%91%8B%E2%9C%A8)](https://git.io/typing-svg) <br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Workspace"  width="40%"/>
+<img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif?raw=true" href="https://github.com/sp-xd" alt="Workspace"  width="40%"/>
 <br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=NadaAli1711&style=flat&color=b57cff&label=PROFILE+VIEWS) 
